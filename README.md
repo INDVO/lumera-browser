@@ -7,13 +7,16 @@
 [![Latest release](https://img.shields.io/github/v/release/INDVO/lumera-browser?style=flat-square&label=release&color=7b5cff)](https://github.com/INDVO/lumera-browser/releases/latest)
 [![Platform](https://img.shields.io/badge/platform-Windows%2010%20%7C%2011-2b2b36?style=flat-square)](https://github.com/INDVO/lumera-browser/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/INDVO/lumera-browser/total?style=flat-square&color=1fd9c0)](https://github.com/INDVO/lumera-browser/releases)
+[![Status](https://img.shields.io/badge/status-beta-f5a524?style=flat-square)](https://github.com/INDVO/lumera-browser/releases)
 
 ### A browser that stays out of the way.
 
 No tab strip, no address bar across the top, no bookmarks toolbar eating your screen.
 One quiet capsule at the bottom, one shortcut away from everything.
 
-**[Download Lumera](https://github.com/INDVO/lumera-browser/releases/latest)** · Windows 10/11 · ~260 MB
+**[Download Lumera](https://github.com/INDVO/lumera-browser/releases/latest)** · Windows 10/11 · ~265 MB
+
+**Lumera is in beta.** Everything here works, but features still change and rough edges happen — updates land often.
 
 </div>
 
@@ -37,7 +40,7 @@ Lumera is built around a single idea: the page is the interface. Chrome is the c
 - **Private profiles.** Each profile keeps its own cookies, history and sessions on your machine. Nothing is uploaded.
 - **Updates arrive in the browser.** When a new version is ready, Lumera offers it in the capsule — download, then restart. No manual downloads, no update pop-ups in the middle of work.
 
-## Install
+## Install (beta)
 
 1. Download **LumeraSetup.exe** from the [latest release](https://github.com/INDVO/lumera-browser/releases/latest).
 2. Run it. Lumera installs into your user folder — no administrator rights required.

@@ -27,7 +27,7 @@ Lumera is built around a single idea: the page is the interface. Chrome is the c
 - **One capsule instead of a toolbar.** Tabs, search, history and spaces live in one small control at the bottom edge. It appears when you need it and fades when you don't.
 - **Spaces.** Separate work, study and personal tabs into named groups that never mix.
 - **Tabs that behave.** Search across open tabs, return to recently closed ones, close others or everything below with a right click. `Ctrl+Tab` jumps to the tab you used before, `Ctrl+K` opens tab search.
-- **A notification pill, not popups.** Consent banners and auto-play requests are collected in a quiet pill instead of interrupting the page.
+- **Notifications stay in the browser.** Site notifications appear in the capsule and are cleared from there, so system toasts never cover the page.
 
 ## Quiet by default
 

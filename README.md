@@ -32,6 +32,7 @@ Lumera is built around a single idea: the page is the interface. Chrome is the c
 ## Quiet by default
 
 - **Built-in ad and tracker blocker.** Works across the web, not just on video sites.
+- **Pages translated in place.** One click in the capsule turns a foreign page into Russian and brings the original back the same way. Add your own AI key in settings for a livelier translation; the built-in engine takes over automatically when the model is unavailable.
 - **No Windows passkey prompts.** Sign in with your password; the system key picker never pops up over a page.
 - **Private profiles.** Each profile keeps its own cookies, history and sessions on your machine. Nothing is uploaded.
 - **Updates arrive in the browser.** When a new version is ready, Lumera offers it in the capsule — download, then restart. No manual downloads, no update pop-ups in the middle of work.
